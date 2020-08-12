@@ -1,22 +1,3 @@
-# 机载电脑配置实录
-
-## 机载电脑推荐及购置
-
-- UP Sqaured
-
-- NUC
-
-
-
-## 开箱
-
-
-
-## 安装Ubuntu 18.04系统
-
-- 制作安装盘
-- 安装
-
 ## 安装各种软件
 
 - 安装Chrome浏览器
@@ -67,14 +48,9 @@
   - 主题下载网址 https://www.pling.com/s/Gnome
 
 
-
-
-
-试一下gazebo仿真
+## 其他
 
 安装sudo rosdep init 下载失败解决方案：https://blog.csdn.net/u013468614/article/details/102917569
 
 
-
-## 飞行测试
 
