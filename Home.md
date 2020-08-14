@@ -1,11 +1,6 @@
-**欢迎使用Prometheus项目！**
+## **欢迎使用Prometheus项目！**
 
-关于项目的使用请仔细阅读本文档。
-
-想进一步学习项目的二次开发及代码背后的理论知识，可报名Pormethesu二次开发课程。
-
-配套硬件购买，请联系**阿木实验室**。
-
+代码及文档使用过程中，发现bug或者任何问题，请在issue区提问！
 
 - 入门
   - [安装及编译](https://github.com/amov-lab/Prometheus/wiki/安装及编译)
