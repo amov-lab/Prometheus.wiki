@@ -24,6 +24,8 @@
   - [圆形穿越](https://github.com/amov-lab/Prometheus/wiki/圆形穿越)
   - [颜色识别及巡线](https://github.com/amov-lab/Prometheus/wiki/颜色识别及巡线)
   - [YOLO通用目标检测](https://github.com/amov-lab/Prometheus/wiki/YOLO通用目标检测)
+- 硬件配置
+  - [Hokuyo激光雷达配置](https://github.com/amov-lab/Prometheus/wiki/Hokuyo激光雷达配置)
 - 其他
   - [开发成员介绍](https://github.com/amov-lab/Prometheus/wiki/开发成员介绍)
   - [ROS常见指令](https://github.com/amov-lab/Prometheus/wiki/ROS常见指令)
