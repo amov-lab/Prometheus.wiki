@@ -2,6 +2,7 @@
   - [安装及编译](https://github.com/amov-lab/Prometheus/wiki/安装及编译)
   - [仿真飞行配置](https://github.com/amov-lab/Prometheus/wiki/仿真飞行配置)
   - [机载飞行配置](https://github.com/amov-lab/Prometheus/wiki/机载飞行配置)
+  - [ROS多机及SSH教程](https://github.com/amov-lab/Prometheus/wiki/ROS多机及SSH教程)
   - [代码概览](https://github.com/amov-lab/Prometheus/wiki/代码概览)
 - Demo学习 - SLAM模块
   - [RTAB-Map建图](https://github.com/amov-lab/Prometheus/wiki/RTAB-Map建图)
