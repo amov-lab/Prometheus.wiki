@@ -29,6 +29,7 @@
   - [圆形穿越](https://github.com/amov-lab/Prometheus/wiki/圆形穿越)
   - [颜色识别及巡线](https://github.com/amov-lab/Prometheus/wiki/颜色识别及巡线)
   - [YOLO通用目标检测](https://github.com/amov-lab/Prometheus/wiki/YOLO通用目标检测)
+  - [3D目标检测（持续开发中）](https://github.com/amov-lab/Prometheus/wiki/3D目标检测)
 - 其他
   - [开发成员介绍](https://github.com/amov-lab/Prometheus/wiki/开发成员介绍)
   - [ROS常见指令](https://github.com/amov-lab/Prometheus/wiki/ROS常见指令)
