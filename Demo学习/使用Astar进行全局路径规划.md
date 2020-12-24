@@ -37,7 +37,7 @@
 - nh.param("planning/safe_distance", safe_distance, 0.25)， 停止距离
 
 订阅话题：  
-- "/prometheus/planning/odom_world" ，map坐标系下无人机位姿
+- "/prometheus/drone_odom" ，map坐标系下无人机位姿
 - "/prometheus/planning/global_pcl"， map坐标系下全局点云
 -  "/prometheus/planning/goal"，目标点坐标，目标点是在全局坐标系map下给出的 
 
@@ -90,7 +90,7 @@
   
   使用激光雷达作为传感器
  - 运行launch文件（请查看launch文件参数说明，并进行调整）
-  		roslaunch prometheus_gazebo sitl_global_planning_3dlidar.launch 
+  		roslaunch prometheus_gazebo sitl_astar_3dlidar.launch 
  - 在打开的rviz窗口中勾选`Global_Planner`、`Octomap_Mapping`及`Ground_Truth`显示
  - 输入2选择A_star算法，无人机将自动起飞
  - 在rviz中通过3D Nav Goal按钮指定目标点，点选该按钮后，同时按住鼠标左右键在rviz窗口中选择一点向上拉  
@@ -106,7 +106,7 @@
   
   使用RGBD相机作为传感器
  - 运行launch文件（请查看launch文件参数说明，并进行调整）
-  		roslaunch prometheus_gazebo sitl_global_planning_rgbd.launch 
+  		roslaunch prometheus_gazebo sitl_astar_rgbd.launch 
  - 在打开的rviz窗口中勾选`Global_Planner`及`Ground_Truth`显示
  - 其他同上
   

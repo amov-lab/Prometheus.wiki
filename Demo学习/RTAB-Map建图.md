@@ -310,7 +310,7 @@ roslaunch prometheus_gazebo sitl_rtabmap.launch
 	<arg name="world" default="$(find prometheus_gazebo)/worlds/obstacle.world"/>
 	<arg name="sdf" default="$(find prometheus_gazebo)/models/P300_D435i/P300_D435i.sdf"/>
 	<arg name="model" default="P300_D435i"/>
-    <include file="$(find prometheus_gazebo)/launch/sitl.launch">
+    <include file="$(find prometheus_gazebo)/launch_basic/sitl.launch">
 	  <arg name="world" value="$(arg world)"/>
 	  <arg name="sdf" value="$(arg sdf)"/>
 	  <arg name="model" value="$(arg model)"/>
@@ -329,7 +329,7 @@ roslaunch prometheus_gazebo sitl_rtabmap.launch
         <arg name="rgb_topic"          value="/realsense_plugin/camera/color/image_raw"/>
         <arg name="depth_topic"        value="/realsense_plugin/camera/depth/image_raw"/>
         <arg name="camera_info_topic"  value="/realsense_plugin/camera/color/camera_info"/>
-        <arg name="odom_topic"         value="/prometheus/planning/odom_world"/> 
+        <arg name="odom_topic"         value="/prometheus/drone_odom"/> 
         <!-- 发布地图的坐标系 -->
         <arg name="map_frame_id"       value="world"/>   
         <!--visualization-->
@@ -340,7 +340,7 @@ roslaunch prometheus_gazebo sitl_rtabmap.launch
 	<!-- 启动rviz,设为false可关闭 -->
 	<arg name="visualization" default="true"/>
 	<group if="$(arg visualization)">
-        <node type="rviz" name="rviz" pkg="rviz" args="-d $(find prometheus_gazebo)/config/rviz_planning.rviz" />
+        <node type="rviz" name="rviz" pkg="rviz" args="-d $(find prometheus_gazebo)/config/rviz_config/rviz_planning.rviz" />
         <!-- obstacle.world 真实点云 -->
         <node pkg="prometheus_slam" type="pc2_publisher_node" name="pc2_publisher_node" output="screen">	
 		    <param name="pcd_path" type="string" value="$(find prometheus_gazebo)/maps/obstacle.pcd" />
@@ -358,7 +358,7 @@ roslaunch prometheus_gazebo sitl_rtabmap.launch
         <arg name="world" default="$(find prometheus_gazebo)/worlds/obstacle.world"/>
         <arg name="sdf" default="$(find prometheus_gazebo)/models/P300_D435i/P300_D435i.sdf"/>
         <arg name="model" default="P300_D435i"/>
-        <include file="$(find prometheus_gazebo)/launch/sitl.launch">
+        <include file="$(find prometheus_gazebo)/launch_basic/sitl.launch">
           <arg name="world" value="$(arg world)"/>
           <arg name="sdf" value="$(arg sdf)"/>
           <arg name="model" value="$(arg model)"/>
@@ -378,7 +378,7 @@ roslaunch prometheus_gazebo sitl_rtabmap.launch
         <arg name="rgb_topic"          value="/realsense_plugin/camera/color/image_raw"/>
         <arg name="depth_topic"        value="/realsense_plugin/camera/depth/image_raw"/>
         <arg name="camera_info_topic"  value="/realsense_plugin/camera/color/camera_info"/>
-        <arg name="odom_topic"         value="/prometheus/planning/odom_world"/> 
+        <arg name="odom_topic"         value="/prometheus/drone_odom"/> 
         <!-- 发布地图的坐标系 -->
         <arg name="map_frame_id"       value="world"/>   
         <!--visualization-->
@@ -390,7 +390,7 @@ roslaunch prometheus_gazebo sitl_rtabmap.launch
 	<!-- 启动rviz,设为false可关闭 -->
 	<arg name="visualization" default="true"/>
 	<group if="$(arg visualization)">
-        <node type="rviz" name="rviz" pkg="rviz" args="-d $(find prometheus_gazebo)/config/rviz_planning.rviz" />
+        <node type="rviz" name="rviz" pkg="rviz" args="-d $(find prometheus_gazebo)/config/rviz_config/rviz_planning.rviz" />
         <!-- obstacle.world 真实点云 -->
         <node pkg="prometheus_slam" type="pc2_publisher_node" name="pc2_publisher_node" output="screen">	
 		    <param name="pcd_path" type="string" value="$(find prometheus_gazebo)/maps/obstacle.pcd" />

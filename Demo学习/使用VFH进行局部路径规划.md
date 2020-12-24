@@ -22,7 +22,7 @@
 订阅目标位置、局部地图和当前无人机odom，并调用局部算法程序(例如：`apf.cpp`， 'vfh.cpp'，通过 "planning/algorithm_mode"来控制)生成控制指令，并发布该指令    
 nh.param("planning/algorithm_mode", algorithm_mode, 0);  //用于设置运行算法的模式，apf=0(默认)，vfh=1
 订阅话题：  
-- "/prometheus/planning/odom_world"    
+- "/prometheus/drone_odom"    
 - "/prometheus/planning/local_pcl"，局部观测的点云数据，位于局部坐标系，需要通过odom 才能转化到全局map坐标系下面
 -  "/prometheus/planning/goal"，目标点坐标，目标点是在全局坐标系map下给出的 
 
@@ -88,7 +88,7 @@ nh.param("planning/algorithm_mode", algorithm_mode, 0);  //用于设置运行算
   
   **使用激光雷达作为传感器**
  - 运行launch文件（请查看launch文件参数说明，并进行调整）
-		roslaunch prometheus_gazebo sitl_local_planning_3Dlidar_vfh.launch
+		roslaunch prometheus_gazebo sitl_vfh_3Dlidar.launch
  - 在打开的rviz窗口中勾选`局部规划`及`Ground_Truth`显示(绿色为真值,红色为激光雷达局部点云)
  - 输入1选择APF算法，无人机将自动起飞(这里使用APF来打印，但是算法已经切换到vfh)
  - 在rviz中通过3D Nav Goal按钮指定目标点，点选该按钮后，同时按住鼠标左右键在rviz窗口中选择一点向上拉 ,然后释放

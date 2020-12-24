@@ -26,7 +26,7 @@ APF参考阅读: http://kovan.ceng.metu.edu.tr/~kadir/academia/courses/grad/cs54
 订阅目标位置、局部地图和当前无人机odom，并调用局部算法程序`apf.cpp`生成控制指令，并发布该指令    
   
 订阅话题：  
-- "/prometheus/planning/odom_world"    
+- "/prometheus/drone_odom"    
 - "/prometheus/planning/local_pcl"，局部观测的点云数据，位于局部坐标系，需要通过odom 才能转化到全局map坐标系下面
 -  "/prometheus/planning/goal"，目标点坐标，目标点是在全局坐标系map下给出的 
 
@@ -93,7 +93,7 @@ APF参考阅读: http://kovan.ceng.metu.edu.tr/~kadir/academia/courses/grad/cs54
   
   **使用激光雷达作为传感器**
  - 运行launch文件（请查看launch文件参数说明，并进行调整）
-  		roslaunch prometheus_gazebo sitl_local_planning_3Dlidar.launch 
+  		roslaunch prometheus_gazebo sitl_apf_3Dlidar.launch 
  - 在打开的rviz窗口中勾选`局部规划`及`Ground_Truth`显示(绿色为真值,红色为激光雷达局部点云)
  - 输入1选择APF算法，无人机将自动起飞
  - 在rviz中通过3D Nav Goal按钮指定目标点，点选该按钮后，同时按住鼠标左右键在rviz窗口中选择一点向上拉  
@@ -110,7 +110,7 @@ APF参考阅读: http://kovan.ceng.metu.edu.tr/~kadir/academia/courses/grad/cs54
   
 
  - 运行launch文件（请查看launch文件参数说明，并进行调整）
-  		roslaunch prometheus_gazebo sitl_local_planning_rgbd.launch 
+  		roslaunch prometheus_gazebo sitl_apf_rgbd.launch 
  - 其他同上
   
   说明:  并不推荐此方案,因为RGBD相机视场较差,避障效果较差,如需使用此方案,需对参数进行调试

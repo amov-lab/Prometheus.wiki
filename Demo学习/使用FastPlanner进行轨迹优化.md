@@ -136,7 +136,7 @@ Bspline轨迹位于bspline_opt文件夹，用于轨迹生成。将混合A*的输
 
 订阅话题
 
-    "/prometheus/planning/odom_world" :  里程计话题
+    "/prometheus/drone_odom" :  里程计话题
     "/prometheus/planning/global_pcl": 全局坐标系下，点云数据
 
 发布话题
@@ -153,7 +153,7 @@ Bspline轨迹位于bspline_opt文件夹，用于轨迹生成。将混合A*的输
 
     "/prometheus/planning/bspline" :  由规划器生成的样条轨迹  
     "/prometheus/fast_planning/replan": 重规划标志  
-    "/prometheus/planning/odom_world": 里程计数据  
+    "/prometheus/drone_odom": 里程计数据  
 
 发布话题：  
 
