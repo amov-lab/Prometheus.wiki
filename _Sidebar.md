@@ -36,7 +36,7 @@
 - 其他
 
   - [开发成员介绍](https://github.com/amov-lab/Prometheus/wiki/开发成员介绍)
-  - [ROS常见指令](https://github.com/amov-lab/Prometheus/wiki/ROS常见指令)
+  - [常见ROS指令](https://github.com/amov-lab/Prometheus/wiki/常见ROS指令)
   - [ubuntu系统软件推荐](https://github.com/amov-lab/Prometheus/wiki/ubuntu系统软件推荐)
   - [ROS多机及SSH教程](https://github.com/amov-lab/Prometheus/wiki/ROS多机及SSH教程)
 

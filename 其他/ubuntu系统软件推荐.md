@@ -1,4 +1,4 @@
-## 安装各种软件
+## ubuntu系统软件推荐
 
 - 安装Chrome浏览器
   - 安装包下载网址：http://www.ubuntuchrome.com/
