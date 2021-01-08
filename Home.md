@@ -6,6 +6,9 @@
   - [安装及编译](https://github.com/amov-lab/Prometheus/wiki/安装及编译)
   - [仿真飞行配置](https://github.com/amov-lab/Prometheus/wiki/仿真飞行配置)
   - [代码概览及功能说明](https://github.com/amov-lab/Prometheus/wiki/项目概览及功能说明)
+  - [Prometheus项目概览与代码框架](https://github.com/amov-lab/Prometheus/wiki/Prometheus项目概览与代码框架)
+  - [Gazebo仿真教程](https://github.com/amov-lab/Prometheus/wiki/Gazebo仿真教程)
+  - [飞行实验教程](https://github.com/amov-lab/Prometheus/wiki/飞行实验教程)
   
 - Demo学习 - 控制模块
   
