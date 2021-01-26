@@ -43,6 +43,7 @@ PX4支持的软件在环一共是有[jMAVSim](https://dev.px4.io/en/simulation/j
 此文件夹中存放基本或通用的launch文件
 
 - 最基本的仿真启动文件，大部分功能均依赖此launch文件
+- 必须成功运行，基本所有功能都会调用该文件
 
 ``` 
     roslaunch prometheus_gazebo sitl.launch	
@@ -54,17 +55,25 @@ PX4支持的软件在环一共是有[jMAVSim](https://dev.px4.io/en/simulation/j
 
 - px4_sender控制测试脚本
 
+- 上手难度：★
+
+- 建议熟练使用！！！
+
   ```c
   roslaunch prometheus_gazebo sitl_control.launch	
   ```
 
 - px4_pos_controller控制测试脚本
 
+- 上手难度：★★
+
   ``` c
   roslaunch prometheus_gazebo sitl_pos_control.launch
   ```
 
 - 航点追踪脚本
+
+- 上手难度：★
 
   ``` c
   roslaunch prometheus_gazebo sitl_waypoint_tracking.launch
@@ -76,16 +85,21 @@ PX4支持的软件在环一共是有[jMAVSim](https://dev.px4.io/en/simulation/j
 
 - 多无人机编队飞行(可实现切换阵型,编队飞行等)
 
+- 上手难度：★★
+
   ```c
   roslaunch prometheus_gazebo sitl_swarm_control_3uav.launch
   roslaunch prometheus_gazebo sitl_swarm_control_5uav.launch
   ```
 
-- 多无人机无人车混合编队飞行(开发测试阶段,功能不齐全)(需要安装turtlebot功能包)
+- 多无人机无人车混合编队飞行(需要安装turtlebot功能包)
+
+- 注：该功能处于开发测试阶段,目前仅可以实现简单移动（无人车与无人机无信息交互）
+
+- 上手难度：★★
 
   ``` c
-  roslaunch prometheus_gazebo sitl_swarm_4uav_4ugv.launch
-  roslaunch prometheus_gazebo sitl_swarm_control_5uav.launch
+  roslaunch prometheus_gazebo sitl_swarm_5uav_4ugv.launch
   ```
 
 ##### launch_detection文件夹
@@ -138,7 +152,7 @@ PX4支持的软件在环一共是有[jMAVSim](https://dev.px4.io/en/simulation/j
   roslaunch prometheus_gazebo sitl_apf_rgbd.launch
   ```
   
-- 局部规划 - VFH方法
+- 局部规划 - VFH方法(有bug，不推荐使用)
 
   ```c
   VFH方法使用2d激光雷达
