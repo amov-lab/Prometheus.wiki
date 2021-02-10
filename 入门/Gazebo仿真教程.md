@@ -83,6 +83,10 @@ PX4支持的软件在环一共是有[jMAVSim](https://dev.px4.io/en/simulation/j
 
 此文件夹中存放与编队控制相关的launch文件
 
+- 安装必备依赖项
+
+sudo apt install xmlstarlet
+
 - 多无人机编队飞行(可实现切换阵型,编队飞行等)
 
 - 上手难度：★★
