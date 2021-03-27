@@ -143,6 +143,20 @@ sudo apt install xmlstarlet
   roslaunch prometheus_gazebo sitl_kcf_detection.launch
   ```
 
+- 云台相关仿真，上手难度：★
+
+  ```
+  ## 与其他仿真不同，云台相关仿真使用typhoon_h480模型
+  ## 云台基本控制测试
+  roslaunch prometheus_gazebo sitl_gimbal_control.launch
+  ## 云台示例程序1：刷锅
+  roslaunch prometheus_gazebo sitl_gimbal_circle.launch
+  ## 云台示例程序2：目标追踪（无视觉信息反馈，使用目标真值进行控制）
+  roslaunch prometheus_gazebo sitl_gimbal_tracking_no_vision.launch
+  ## 云台示例程序3：目标追踪（有视觉信息反馈，使用目标真值进行控制）
+  roslaunch prometheus_gazebo sitl_gimbal_tracking.launch
+  ```
+
 #####　launch_planning文件夹
 
 此文件夹中存放与路径规划相关的launch文件
