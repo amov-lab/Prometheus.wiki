@@ -41,6 +41,7 @@
   - [圆形穿越](https://github.com/amov-lab/Prometheus/wiki/圆形穿越)
   - [颜色识别及巡线](https://github.com/amov-lab/Prometheus/wiki/颜色识别及巡线)
   - [YOLO通用目标检测](https://github.com/amov-lab/Prometheus/wiki/YOLO通用目标检测)
+  - [二维码检测](https://github.com/amov-lab/Prometheus/wiki/二维码检测)
   - [3D目标检测（持续开发中）](https://github.com/amov-lab/Prometheus/wiki/3D目标检测)
   
 - Demo学习 - SLAM模块
