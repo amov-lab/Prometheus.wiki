@@ -102,7 +102,7 @@ roslaunch prometheus_detection yolov5_intel_openvino.launch
 
 运行结果如下：
 
-![Screenshot from 2021-04-03 17-51-05](http://jario.ren/images/2104/Screenshot-17-51-05.png)
+![image-20210403230951069](http://jario.ren/images/2104/image-20210403230951069.png)
 
 #### 6. 输入ROS-Launch参数
 
@@ -121,7 +121,7 @@ roslaunch prometheus_detection yolov5_intel_openvino.launch
 其中：
 
 - **output_topic**：检测结果输出话题（消息类型：`MultiDetectionInfo.msg`）
-- **camera_parameters**：相机参数文件（为例估计视线角误差、目标位置）
+- **camera_parameters**：相机参数文件（为了估计视线角误差、目标位置）
 - **object_names_txt**：目标类别描述`txt`问题（具体见：`<path to Prometheus>/Modules/object_detection/py_nodes/yolov5_openvion_client/class_desc/coco.txt`）
 
 #### 7. 输出ROS话题解析
@@ -163,7 +163,7 @@ float32 yaw_error
 
 **如果想输出**`position`，需要在类别描述文件（如`<path to Prometheus>/Modules/object_detection/py_nodes/yolov5_openvion_client/class_desc/coco.txt`）中填写目标的高度与宽度（单位：`m`）。
 
-![Screenshot from 2021-04-03 18-26-26](http://jario.ren/images/2104/Screenshot-18-26-26.png)
+![image-20210403231019265](http://jario.ren/images/2104/image-20210403231019265.png)
 
 > 如上图，以人（person）为例，设置宽度`0.5m`，高度`1.8m`
 
@@ -171,9 +171,13 @@ float32 yaw_error
 
 源代码位置：`<path to Prometheus>/Modules/object_detection/py_nodes/yolov5_openvion_client/yolov5_openvion_client.py`，（`112-114`行）
 
-![Screenshot from 2021-04-03 18-28-20](http://jario.ren/images/2104/Screenshot-18-28-20.png)
+![image-20210403231510904](http://jario.ren/images/2104/image-20210403231510904.png)
 
-> `cls==0`用来判断是否为类别—person，`cls_hs[cls]`用来读取目标高度，`camera_matrix[1][1]`为垂直方向像素焦距，`h`物体的像素高度（被归一化到0-1）
+> `cls==0`用来判断是否为类别—person，`cls_hs[cls]`用来读取目标高度（读到的数就是我们写在`coco.txt`里的`1.8m`），`camera_matrix[1][1]`为垂直方向像素焦距（由相机标定参数文件决定），`h`物体的像素高度（为实时检测结果，并被归一化到0-1）
+
+#### 附：目标位置测量原理
+
+![image-20210404002310773](http://jario.ren/images/2104/image-20210404002310773.png)
 
 ## 三、训练自己的yolov5模型并部署
 
