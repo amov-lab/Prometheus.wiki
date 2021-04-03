@@ -122,7 +122,7 @@ roslaunch prometheus_detection yolov5_intel_openvino.launch
 
 - **output_topic**：检测结果输出话题（消息类型：`MultiDetectionInfo.msg`）
 - **camera_parameters**：相机参数文件（为例估计视线角误差、目标位置）
-- **object_names_txt**：目标类别描述`txt`问题（具体见：``<path to Prometheus>/Modules/object_detection/py_nodes/yolov5_openvion_client/class_desc/coco.txt`）
+- **object_names_txt**：目标类别描述`txt`问题（具体见：`<path to Prometheus>/Modules/object_detection/py_nodes/yolov5_openvion_client/class_desc/coco.txt`）
 
 #### 7. 输出ROS话题解析
 
