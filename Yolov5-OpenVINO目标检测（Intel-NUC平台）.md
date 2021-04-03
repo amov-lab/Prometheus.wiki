@@ -169,7 +169,7 @@ float32 yaw_error
 
 **然后**，需要修改源代码，这里以**高度**估计人距离摄像机的距离，并以此估计`position`。
 
-源代码位置：``<path to Prometheus>/Modules/object_detection/py_nodes/yolov5_openvion_client/yolov5_openvion_client.py`，（`112-114`行）
+源代码位置：`<path to Prometheus>/Modules/object_detection/py_nodes/yolov5_openvion_client/yolov5_openvion_client.py`，（`112-114`行）
 
 ![Screenshot from 2021-04-03 18-28-20](http://jario.ren/images/2104/Screenshot-18-28-20.png)
 
