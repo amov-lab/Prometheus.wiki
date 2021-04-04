@@ -41,7 +41,7 @@
   - [自主降落](https://github.com/amov-lab/Prometheus/wiki/自主降落)
   - [圆形穿越](https://github.com/amov-lab/Prometheus/wiki/圆形穿越)
   - [颜色识别及巡线](https://github.com/amov-lab/Prometheus/wiki/颜色识别及巡线)
-  - [YOLO通用目标检测](https://github.com/amov-lab/Prometheus/wiki/YOLO通用目标检测)
+  - [Yolov3/v4通用目标检测](https://github.com/amov-lab/Prometheus/wiki/YOLO通用目标检测)
   - [Yolov5-OpenVINO目标检测（Intel-NUC平台）](https://github.com/amov-lab/Prometheus/wiki/Yolov5-OpenVINO目标检测（Intel-NUC平台）) 
   
 - Demo学习 - SLAM模块
