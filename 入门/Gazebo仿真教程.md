@@ -38,7 +38,7 @@ PX4支持的软件在环一共是有[jMAVSim](https://dev.px4.io/en/simulation/j
 - **开发建议**：阅读gazebo文件及其所指向的源文件（大部分代码都有注释）！
 - 部分参数在launch文件中可直接修改，部分参数需要修改对应的config文件
 
-#####　launch_basic文件夹
+##### launch_basic文件夹
 
 此文件夹中存放基本或通用的launch文件
 
