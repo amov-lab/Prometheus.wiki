@@ -143,6 +143,12 @@ sudo apt install xmlstarlet
   roslaunch prometheus_gazebo sitl_kcf_detection.launch
   ```
 
+- Aruco码检测
+
+  ``` c
+  roslaunch prometheus_gazebo sitl_aruco_detection.launch
+  ```
+
 - 云台相关仿真，上手难度：★
 
   ```
@@ -157,7 +163,7 @@ sudo apt install xmlstarlet
   roslaunch prometheus_gazebo sitl_gimbal_tracking.launch
   ```
 
-#####　launch_planning文件夹
+##### launch_planning文件夹
 
 此文件夹中存放与路径规划相关的launch文件
 
