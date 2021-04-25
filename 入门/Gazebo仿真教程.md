@@ -106,13 +106,13 @@ sudo apt install xmlstarlet
   roslaunch prometheus_gazebo sitl_swarm_5uav_4ugv.launch
   ```
 
-集群仿真支持激光雷达传感器
+- 集群仿真支持激光雷达传感器
 
-上手难度：★
+- 上手难度：★
 
-```
-roslaunch prometheus_gazebo sitl_swarm_control_3uav_with_laser.launch
-```
+  ```
+  roslaunch prometheus_gazebo sitl_swarm_control_3uav_with_laser.launch
+  ```
 
 
 
