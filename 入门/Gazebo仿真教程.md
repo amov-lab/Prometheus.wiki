@@ -106,6 +106,16 @@ sudo apt install xmlstarlet
   roslaunch prometheus_gazebo sitl_swarm_5uav_4ugv.launch
   ```
 
+集群仿真支持激光雷达传感器
+
+上手难度：★
+
+```
+roslaunch prometheus_gazebo sitl_swarm_control_3uav_with_laser.launch
+```
+
+
+
 ##### launch_detection文件夹
 
 此文件夹中存放与目标检测相关的launch文件,如自主降落等
