@@ -18,5 +18,4 @@ A: ① 确认系统是否含有sdf库
 
    将include_directories()部分的# /usr/include/sdformat-6.2接触注释再进行编译.
 
-ROS学习推荐网站：
-https://www.ncnynl.com/archives/201701/1273.html
+
