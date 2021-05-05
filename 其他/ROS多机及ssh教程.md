@@ -82,7 +82,7 @@ sudo gedit .bashrc
 ```
 在最后一行加上
 ``` c
-export ROS_MASTER_UIR=http://192.168.1.1:11311
+export ROS_MASTER_URI=http://192.168.1.1:11311
 ```
 
 然后，在**机载电脑**端（从机）
@@ -92,7 +92,7 @@ sudo gedit .bashrc
 在最后一行加上
 ``` c
 export ROS_HOSTNAME=192.168.1.1x
-export ROS_MASTER_UIR=http://192.168.1.1:11311
+export ROS_MASTER_URI=http://192.168.1.1:11311
 ```
 
 配置到此结束。
