@@ -143,9 +143,9 @@ roslaunch prometheus_gazebo sitl_swarm_8uav.launch
 ```
 
 ```
-## 多无人机无人车混合编队飞行(需要安装turtlebot功能包)，上手难度：★★ （暂不可用，请等待更新）
+## 多无人机无人车混合编队飞行(需要安装turtlebot功能包)，上手难度：★★ 
 ## 注：该功能处于开发测试阶段,目前仅可以实现简单移动（无人车与无人机无信息交互）
-roslaunch prometheus_gazebo sitl_swarm_5uav_4ugv.launch
+roslaunch prometheus_gazebo sitl_swarm_4uav_4ugv.launch
 ```
 
 ##### launch_slam文件夹
