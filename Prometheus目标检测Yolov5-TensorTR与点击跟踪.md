@@ -25,6 +25,7 @@ pip3 install pycuda
 在Prometheus目录下，输入：
 
 ```shell
+cd <path-to-prometheus>
 chmod +x ./Scripts/install_detection_yolov5tensorrt.sh
 ./Scripts/install_detection_yolov5tensorrt.sh
 ```
@@ -60,6 +61,7 @@ sudo ./yolov5 -s # 生成yolov5s.engine文件
 启动yolov5-tensorrt服务端（负责读取摄像头，检测目标）
 
 ```
+cd <path-to-prometheus>
 chmod +x ./Scripts/start_yolov5tensorrt_server.sh
 ./Scripts/start_yolov5tensorrt_server.sh
 ```
