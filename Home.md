@@ -43,7 +43,7 @@
   - [颜色识别及巡线](https://github.com/amov-lab/Prometheus/wiki/颜色识别及巡线)
   - [Yolov3/v4通用目标检测](https://github.com/amov-lab/Prometheus/wiki/YOLO通用目标检测)
   - [Yolov5-OpenVINO目标检测（Intel-NUC平台）](https://github.com/amov-lab/Prometheus/wiki/Yolov5-OpenVINO目标检测（Intel-NUC平台）) 
-  - [Prometheus目标检测Yolov5-TensorTR与点击跟踪](https://github.com/amov-lab/Prometheus/wiki/Prometheus目标检测Yolov5-TensorTR与点击跟踪)
+  - [Yolov5-TensorTR目标检测与点击跟踪（Nvidia-TX2/NX平台）](https://github.com/amov-lab/Prometheus/wiki/Prometheus目标检测Yolov5-TensorTR与点击跟踪)
 
 - Demo学习 - SLAM模块
   
