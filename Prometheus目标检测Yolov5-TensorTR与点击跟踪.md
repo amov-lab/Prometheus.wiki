@@ -9,6 +9,8 @@
 | Nvidia GTX 1080Ti       | yolov5s    | 608        | 65.2     |
 | Nvidia Jetson Xavier NX | yolov5s    | 608        | 27.1     |
 
+[**测试视频-bilibili**](https://www.bilibili.com/video/BV1MN411Z7dE?share_source=copy_web)
+
 ### 1. 下载编译prometheus-yolov5-tensorrt子模块
 
 首先安装2个依赖项：
