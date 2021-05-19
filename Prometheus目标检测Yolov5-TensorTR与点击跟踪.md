@@ -2,6 +2,13 @@
 
 > 注意，运行Yolov5-TensorRT需要安装CUDA、TensorRT，如果没有安装，请参考**附录1**
 
+先看速度测试：
+
+| 平台                    | Yolov5模型 | 输入分辨率 | 检测帧率 |
+| ----------------------- | ---------- | ---------- | -------- |
+| Nvidia GTX 1080Ti       | yolov5s    | 608        | 65.2     |
+| Nvidia Jetson Xavier NX | yolov5s    | 608        | 27.1     |
+
 ### 1. 下载编译prometheus-yolov5-tensorrt子模块
 
 首先安装2个依赖项：
