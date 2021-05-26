@@ -20,6 +20,7 @@
   - [仿真环境配置](https://github.com/amov-lab/Prometheus/wiki/仿真环境配置)
   - [Promehteus仿真功能](https://github.com/amov-lab/Prometheus/wiki/Promehteus仿真功能)
   - [Q&A汇总](https://github.com/amov-lab/Prometheus/wiki/Q&A汇总)
+  - [Prometheus交流群答疑精选](https://github.com/amov-lab/Prometheus/wiki/Prometheus交流群答疑精选)
 - 真实飞行教程
   - [飞行实验教程](https://github.com/amov-lab/Prometheus/wiki/飞行实验教程)
   - [激光雷达配置](https://github.com/amov-lab/Prometheus/wiki/Trouble-Shoot)
