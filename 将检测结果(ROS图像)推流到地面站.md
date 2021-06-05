@@ -311,7 +311,7 @@ roslaunch prometheus_detection web_cam0.launch  # 打开一个usb摄像头0
 roslaunch prometheus_detection rtmp_stream.launch  # 开始推流
 ```
 
-具体的Python推理代码如下（位置在`Prometheus/Modules/object_detection/py_nodes/rtmp_stream/ocv_rtmp_stream.py`）：
+具体的Python推流代码如下（位置在`Prometheus/Modules/object_detection/py_nodes/rtmp_stream/ocv_rtmp_stream.py`）：
 
 ```python
 #!/usr/bin/env python
