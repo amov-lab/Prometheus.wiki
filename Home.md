@@ -45,6 +45,7 @@
   - [Yolov3/v4通用目标检测](https://github.com/amov-lab/Prometheus/wiki/YOLO通用目标检测)
   - [Yolov5-OpenVINO目标检测（Intel-NUC平台）](https://github.com/amov-lab/Prometheus/wiki/Yolov5-OpenVINO目标检测（Intel-NUC平台）) 
   - [Yolov5-TensorTR目标检测与点击跟踪（Nvidia-TX2/NX平台）](https://github.com/amov-lab/Prometheus/wiki/Prometheus目标检测Yolov5-TensorTR与点击跟踪)
+  - [将检测结果（ROS图像）推流到地面站](https://github.com/amov-lab/Prometheus/wiki/将检测结果(ROS图像)推流到地面站)
 
 - Demo学习 - SLAM模块
   
