@@ -1,5 +1,32 @@
 ## Q&A汇总
 
+Q：如何解决切换双系统时，时间不一致的问题？
+
+A：
+
+打开Ubuntu系统，打开终端，依次输入：
+安装“ntpdate”：
+
+```
+sudo apt-get install ntpdate
+```
+
+连接“time.windows.com”：
+
+```
+sudo ntpdate time.windows.com
+```
+
+然后，再输入下面的命令，更新硬件：
+
+```
+sudo hwclock --localtime --systohc
+```
+
+
+
+其他解决方法参考链接：https://blog.csdn.net/weixin_42042056/article/details/104438687
+
 ### detection模块编译问题（默认安装了Opencv4时）
 
 报错如下：
