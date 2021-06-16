@@ -120,3 +120,74 @@ sudo apt install xmlstarlet ![在这里插入图片描述](https://img-blog.csdn
 
 
 **A：** 你没编译上，或者source失败，系统找不到node，编译啊。。。
+
+## 2021.6.7 - 2021.6.13
+
+**Q：** 请问将sitl_swarm_control_3uav.launch文件中的控制模式改为速度追踪，在swarm_controller.cpp中改变了算法的参数，但是最后在gazebo中让飞机飞行时和原来的效果一样，看不出有什么区别，这是怎么回事呢？参数试了多次，差距很大，参数全为0也和原来一样![在这里插入图片描述](https://img-blog.csdnimg.cn/20210615072859853.jpg?x-oss-process=image)
+
+
+
+![542973507161650325](https://img-blog.csdnimg.cn/img_convert/cfc3c7a2abd80d17a5a6d1244b80eacf.png)
+**A：** 你确认下当前command的模式是什么？在ground station中可以看到
+
+------
+
+**Q：** 大家有没有遇到 libreaksense2-dkms 无法定位文件这个问题？
+
+![在这里插入图片描述](https://img-blog.csdnimg.cn/20210615073244956.jpg?x-oss-process=image)
+**A：**   有脚本可以自动安装，可以选编译那个
+1, https://blog.csdn.net/u013383864/article/details/112003428
+
+2. https://github.com/jetsonhacks/installRealSenseSDK
+
+
+
+
+-----
+
+
+**Q：** 请问prometheus里面穿框用的框的gazebo模型如何设置碰撞属性呢，我自己添加了别的形状stl文件，替换了里面的框形状的stl文件，但是前者不具有碰撞属性，后者是具有的，我是用catia画的模型然后转成stl文件的
+
+**A：** URDF还是SDF呀？如果是URDF可以参考下面的链接
+http://gazebosim.org/tutorials?tut=ros_urdf&cat=connect_ros
+**Q：** sdf的,我就画个方形的框，我看到阿木里面是圆框，然后设置碰撞属性那我直接替换成了我的stl文件，但是飞机直接从框的外形穿过去了,visual属性都换了的，那个框的sdf里面只要涉及到stl文件的都换我自己的了,不知道是不是和我画用的软件有关系,剩下的都是用的阿木里面的这个sdf
+![在这里插入图片描述](https://img-blog.csdnimg.cn/20210615073536407.png?x-oss-process=image)
+然后在world里加了这个
+![在这里插入图片描述](https://img-blog.csdnimg.cn/20210615073552761.png)
+感觉还是我的stl的问题，因为阿木那个stl就没问题,我看看换solidworks行不行
+
+**A：** 你可以试试blender
+
+**Q：** 问题解决了，换solidwork就可以了
+
+-----
+
+
+**Q：** 有人用联想Y9000K2020么？[苦涩]有遇到过装双系统直接花屏的情况嘛？[苦涩]
+
+**A：** 我台式机之前装Prometheus的镜像也是直接花屏,然后曲线方式，在笔记本上把Prometheus的镜像装到u盘里，然后插到台式机上配置使用
+
+**A：** 禁用独显以后再试试，我联想r7000之前也是花屏
+
+
+-----
+
+
+**Q：** prometheus的slam模块在xavier上编译 报缺少emmintrin.h这个错，我查的这个头文件只有x86架构才有,所以这个仿真不能直接抄到 arm64上吗？
+
+**A：** 仿真不能在arm平台运行，项目可以部署在arm平台
+
+![在这里插入图片描述](https://img-blog.csdnimg.cn/20210615073844855.jpg?x-oss-process=image)
+**Q：** 换个nuc的话 也是 x86架构，岂不是就可以直接部署了？
+
+**A：** YES
+
+-----
+
+
+**Q：** 我用这个跑了下仿真，然后飞机节点没起来?但是部署应该没什么问题![在这里插入图片描述](https://img-blog.csdnimg.cn/20210615074104424.jpg?x-oss-process=image)
+
+
+**A：** 跑的什么节点？
+**Q：** px4.sitl,进gazebo后没话题出来,z8300就是一个凌动，赛扬都比他强
+**A：**  我没用gazebo 用的px4的飞控,控制模块是可以移植的
