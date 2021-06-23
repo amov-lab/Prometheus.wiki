@@ -191,3 +191,36 @@ http://gazebosim.org/tutorials?tut=ros_urdf&cat=connect_ros
 **A：** 跑的什么节点？
 **Q：** px4.sitl,进gazebo后没话题出来,z8300就是一个凌动，赛扬都比他强
 **A：**  我没用gazebo 用的px4的飞控,控制模块是可以移植的
+
+## 2021.6.14 - 2021.6.20
+
+**Q：** gazebo里无人机只能飞50m，我想飞100m需要改world嘛，我改了launch没有用
+
+**A：** 设置控制算法中的geo_fence地理围栏参数，改大一点
+**Q：** 是这个文件吗
+![在这里插入图片描述](https://img-blog.csdnimg.cn/20210621145659925.jpg)
+
+**A：** 你跑的哪个launch，自己对应找一下参数文件在哪
+![在这里插入图片描述](https://img-blog.csdnimg.cn/20210621145737409.jpg)
+![在这里插入图片描述](https://img-blog.csdnimg.cn/20210621145746163.jpg)
+我猜是这个文件,如果你连跑的launch所调用的所有文件没有过一遍的话，这是一个很差的开发习惯。即使看不懂，也要过一遍，这是基本开发准则。
+
+
+------
+
+**Q：** 想问大家一下，我在运行make px4_sitl gazebod 时候，显示没有安装numpy，之后我安装成功了，再次运行make px4_sitl gazebo，还出现没有安装numpy ? 我的python是2.7版本的,大家知道是什么原因嘛
+![在这里插入图片描述](https://img-blog.csdnimg.cn/20210621145515682.jpg)
+
+
+**A：**  去px4 GitHub issue去查关键词
+
+**A：** 应该是make px… 用的python环境和你安装numpy发的python环境不一致。建议先了解缺少numpy包的python环境，针对缺包的python环境安装对应的numpy
+
+------
+
+**Q：** 运行仿真的launch文件，有时候会加载特别久，有什么好的方法可以加快打开速度的吗？
+
+**A：** 看一下wiki，需要切换PX4的分支,看一下wiki，离线下载一下gazebo模型
+![在这里插入图片描述](https://img-blog.csdnimg.cn/20210621145909109.jpg)
+![在这里插入图片描述](https://img-blog.csdnimg.cn/20210621145919854.jpg)
+
