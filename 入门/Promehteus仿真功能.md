@@ -148,6 +148,18 @@ roslaunch prometheus_gazebo sitl_swarm_8uav.launch
 roslaunch prometheus_gazebo sitl_swarm_4uav_4ugv.launch
 ```
 
+##### launch_ego_planner文件夹（测试阶段！）
+ - 注意需要切换prometheus_px4飞控固件分支至Prometheus_swarm
+
+```
+cd Prometheus
+## 编译
+./compile_ego.sh
+## 运行
+./ego_test.sh
+```
+
+
 ##### launch_slam文件夹
 
 ```
