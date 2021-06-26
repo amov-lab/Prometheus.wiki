@@ -119,6 +119,19 @@ roslaunch prometheus_detection yolov5_intel_openvino.launch
 
 ![image-20210403230951069](http://jario.ren/images/2104/image-20210403230951069.png)
 
+
+> 如果想把检测结果图像推流到地面站，可以运行如下代码（不需要推流结果，请自动忽略该步骤）
+
+```
+cd <path-to-Prometheus>/
+./Scripts/start_yolov5openvino_server_with_streaming.sh
+# Ctrl+t 打开一个新的命令行页面，并运行：
+roslaunch prometheus_detection yolov5_intel_openvino.launch
+```
+
+[**推流效果测试视频-bilibili**](https://www.bilibili.com/video/BV1jh411Y7Su?share_source=copy_web)
+
+
 #### 6. 输入ROS-Launch参数
 
 以`<path-to-Prometheus>/Modules/object_detection/launch/yolov5_intel_openvino.launch`为例：
