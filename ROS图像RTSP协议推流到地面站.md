@@ -1,6 +1,8 @@
 ## ROS图像RTSP协议推流到地面站
 
-> 仅可以用于Nvidia TX2与NX平台，通过Nvidia Gstreamer进行编码，延时非常低
+仅可以用于Nvidia TX2与NX平台，通过Nvidia Gstreamer进行编码，延时非常低，
+
+[**NX低延时推流测试视频-bilibili**](https://www.bilibili.com/video/BV1Wf4y1t7pQ?share_source=copy_web)
 
 #### 1 安装依赖
 
