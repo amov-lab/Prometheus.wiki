@@ -224,3 +224,33 @@ http://gazebosim.org/tutorials?tut=ros_urdf&cat=connect_ros
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/20210621145909109.jpg)
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/20210621145919854.jpg)
 
+## 2021.6.28 - 2021.7.5
+
+**Q：** 飞机速度信息可以短时间内估算位置么
+
+**A：** 我只知道加速度计   磁力计  陀螺仪，这三个可以测出姿态信息，建议看阿木的px4开发课
+
+
+------
+
+**Q：** 有大佬知道为啥用make amov_sitl gazebo_p450然后打开mavros 运行px4官网的demo_node节点可以正常起飞，但用roslaunch px4 mavros_posix_sitl.launch却飞不起来吗
+
+![在这里插入图片描述](https://img-blog.csdnimg.cn/20210705082647439.jpg)
+![在这里插入图片描述](https://img-blog.csdnimg.cn/20210705082703862.jpg)
+
+
+
+**A：** 官方demo跑不了的，运行mavros_posix_sitl.launch文件，默认定位是aid和hgt都是vision传进去的。可以把ekf2_vision改为ekf2_gps,可以把ekf2_vision改为ekf2_gps
+
+------
+
+**Q：**  请问一下 prometheus适合用虚拟机还是双系统呢,那我直接装ubuntu好了
+
+**A：**  双系统。 虚拟机会存在各种莫名的报错。 而且用不了GPU,建议双系统，尽可能用固态盘,
+不是说机械盘不能用嗷，就是万一你内存太小，固态盘做swap交换分区起码还能用，机械盘的swap实在是一言难尽
+
+------
+
+**Q：** 请问大家：如果在室外用gps飞行的话，世界坐标系的原点是起飞点吗？
+
+**A：** 是开机时的那个点
