@@ -59,7 +59,7 @@
 - 其他
 
   - [开发成员介绍](https://github.com/amov-lab/Prometheus/wiki/开发成员介绍)
-  - [ROS常见指令](https://github.com/amov-lab/Prometheus/wiki/ROS常见指令)
+  - [ROS常见指令](https://github.com/amov-lab/Prometheus/wiki/%E5%B8%B8%E8%A7%81ROS%E6%8C%87%E4%BB%A4)
   - [ubuntu系统软件推荐](https://github.com/amov-lab/Prometheus/wiki/ubuntu系统软件推荐)
   - [Trouble-Shoot](https://github.com/amov-lab/Prometheus/wiki/Trouble-Shoot)
 
