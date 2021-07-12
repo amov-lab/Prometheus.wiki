@@ -140,6 +140,9 @@ sudo apt install xmlstarlet
 ## 多无人机编队飞行(可实现切换阵型,编队飞行等)，上手难度：★★
 roslaunch prometheus_gazebo sitl_swarm_4uav.launch
 roslaunch prometheus_gazebo sitl_swarm_8uav.launch
+
+## 编队+APF避障（测试中，可以运行）
+roslaunch prometheus_gazebo sitl_swarm_4uav_vel.launch
 ```
 
 ```
