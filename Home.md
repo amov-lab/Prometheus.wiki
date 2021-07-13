@@ -62,4 +62,7 @@
   - [ROS常见指令](https://github.com/amov-lab/Prometheus/wiki/%E5%B8%B8%E8%A7%81ROS%E6%8C%87%E4%BB%A4)
   - [ubuntu系统软件推荐](https://github.com/amov-lab/Prometheus/wiki/ubuntu系统软件推荐)
   - [Trouble-Shoot](https://github.com/amov-lab/Prometheus/wiki/Trouble-Shoot)
+  - [科学上网指引](https://github.com/amov-lab/Prometheus/wiki/%E5%85%B3%E4%BA%8EGithub%E4%BB%A5%E5%8F%8A%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91%E7%9B%B8%E5%85%B3%E6%8C%87%E5%BC%95)
+
+
 
