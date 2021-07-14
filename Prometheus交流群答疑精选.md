@@ -254,3 +254,16 @@ http://gazebosim.org/tutorials?tut=ros_urdf&cat=connect_ros
 **Q：** 请问大家：如果在室外用gps飞行的话，世界坐标系的原点是起飞点吗？
 
 **A：** 是开机时的那个点
+
+## 2021.7.6 - 2021.7.11
+
+**Q：** promentheus 只能用在多旋翼上吗？固定翼飞机能用这个进行二次开发吗？
+
+**A：** 简单回答：可以。
+
+------
+
+**Q：** Ubuntu怎么科学上网呢,rosdep update一天了
+**A：** proxy代理 ,Csdn上搜,应该能搜到
+**A：** https://blog.csdn.net/jasdhasd/article/details/105607125昨天也有同学update了一天，用这个解决的
+**A：** https://blog.csdn.net/nanianwochengshui/article/details/105702188或者可以从github上下载下来把要访问的github网址全改成本地路径
