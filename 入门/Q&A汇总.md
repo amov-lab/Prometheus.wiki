@@ -84,3 +84,29 @@ sudo rm -r build
 sudo rm -r devel
 ./compile_detection.sh
 ```
+**Q：** 有大佬会用英伟达的板子收can口的消息吗
+
+**A：** 我玩过can和485，不过是在stm32上不是在英伟达上，可以通过一个分析仪can转usb插到英伟达上，然后把他当成串口用就好了
+![在这里插入图片描述](https://img-blog.csdnimg.cn/e2718279a28c4143a7955516f03eed24.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L01ha2VyX3BhY2U=,size_16,color_FFFFFF,t_70)
+**A：**  我是这样用的，大概看看can协议（一张表），我是找到要用的can盒的官网，下载官方的ros功能包和demo，照着demo改一改，能通信，能控制vcu了就直接用了。感觉好像不用这么麻烦的学一遍。
+
+
+----
+
+**Q：**  兄弟们，碰到个问题，我把一个cpp改坏了，然后我把原来的代码粘贴回去之后又编译了，source了，可是机器人的行为还是跟我改坏的那个文件里写的一样，这是啥问题呀
+
+
+**A：**   中间文件，删了。 rosclean
+**Q：**   直接在终端敲rosclean？
+**A：**    可能删一下build，重新编译一遍？
+**A：**    正常来说应该是build会被覆盖吧如果编译的话,干就完了，多试试
+
+----
+
+**Q：**  在编译px4的时候遇到了这个问题，查了一些资料，有卸载重新安装gazebo，也有在.bashrc中export这个路径，但是都不能解决。有没有大佬知道该怎么解决呀
+![在这里插入图片描述](https://img-blog.csdnimg.cn/635989981ac246e2ad7e4085f99a4380.jpg#pic_center)
+
+**A：**   我也遇到过。你的gazebo版本是多少吖
+**A：**    .bashrc需要export一下sdf的路径，搜一下csdn有挺多的
+**A：**   是gazebo9的
+**A：**   我也加了一下，最开始也不太行，后来又试了好多，也不知道是给sdf加权限还是又安装了什么就突然又好了
