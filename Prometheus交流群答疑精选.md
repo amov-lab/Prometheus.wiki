@@ -750,3 +750,208 @@ common文件夹为了省事儿直接copy的（小小的根据tello修改了下�
 
 ***
 ## 2021.8.30 - 2021.9.5
+
+
+**Q：** 室内定点飞行能改用激光雷达吗
+
+
+**A：** 可以,NX开发板，Ubuntu18.04，思岚S1雷达，扫描频率20HZ，室内定点很稳
+>1.检测运行雷达和slam
+roslaunch rplidar_ros view_rplidar_s1.launch
+rolaunch rplidar_ros slam.launch
+2.px4通讯
+sudo chmod 777 /dev/ttyTSH0
+roslaunch mavros px4.launch
+3.运行location //在location包里运行
+source devel/setup.bash
+rosrun location location
+4.检查是否运行成功
+rostopic echo /mavros/vision_pose/pose 是否有输出
+
+**A：**  坐标系得改一下
+
+
+**A：**  还有ekf_改24就行了
+
+------
+**Q：** 请问是不是出来这个就表示px4编译成功了啊
+![在这里插入图片描述](https://img-blog.csdnimg.cn/91491bc0fcdf493291465ee3e9887fcd.jpg)
+
+
+
+**A：** 还不是  检查连接状态是不是conected
+
+**Q：** 是mavros和px4连接吗?
+![在这里插入图片描述](https://img-blog.csdnimg.cn/c906517f8fe1487692a957b462664113.jpg)
+**A：**   这是编译成功了 再运行一下 mavros px4.launch  可以打印一下 mavros/state看一下是否已连接
+**Q：**    roslaunch px4 mavros_posix_sitl.launch我刚刚运行的这个，不知道是不是这个
+![在这里插入图片描述](https://img-blog.csdnimg.cn/ebc467309b4b489aa5fa580da69cd206.jpg)
+应该算连接上了吧
+
+A: 为什么不参考下prometheus中的设置呢?
+Q: 好 我去试试
+
+------
+**Q：**  大佬们，连p450的时候有没碰到这种情况
+![在这里插入图片描述](https://img-blog.csdnimg.cn/a62ee2428f744e0ba54665a8d1413487.jpg)
+
+
+
+**A：** nomachine版本不一致有这个问题，pc的版本和机载计算机的版本不一致
+
+
+
+------
+**Q：** p450检测不到t265，有人碰到这个问题吗
+
+
+**A：** 这个要确定什么线材 是不是我们提供的t265 ，线材接触不良 ，除了线材问题 系统是识别的
+
+
+
+------
+**Q：** 我的px4接jetson nano和 nx，接(6 8 10)的引脚，但cat /dev/ttyTHS1
+ nano会有数据传输，但换nx就没有 
+
+
+**A：** THS1改成0试一试
+**Q：**  确实 我整错串口号了
+
+
+
+
+------
+**Q：**  仿真的时候飞机一起飞，就一直上升，超出了范围
+![在这里插入图片描述](https://img-blog.csdnimg.cn/516f950e3090485288c67296a48188ca.jpg)
+
+
+
+**A：**  怎么操作流程
+roslaunch prometheus_gazebo sitl.launch
+
+
+
+------
+**Q：**   仿真的时候飞机一起飞，就一直上升，超出了范围？
+![在这里插入图片描述](https://img-blog.csdnimg.cn/16afa94074c64931b80dc6fcd04a6062.jpg)
+**A： **  怎么操作流程
+**Q：**   
+>roslaunch prometheus_gazebo sitl.launch
+>rosrun prometheus_control terminal_control 
+
+控制输入 999，然后输入1 起飞，就飞走了 其它的功能也是这样
+
+
+ **A：**  感觉像是 ekf_vision 模式那里 是不是没调对? 
+ **A：**   是不是订阅的odom话题不对?
+ 
+![在这里插入图片描述](https://img-blog.csdnimg.cn/e34f8ab998cd4f71810c924eca9337ca.jpg)
+  **A： **  直接运行sitl_control.launch
+
+ **Q：**  好 效果一样 没有改过，用的默认环境装的，之前其他电脑装过一次，没有出现这个问题  挺奇怪
+
+
+  **A：**   这个选的什么  gazebo真值数据没有传进去，正常在地面上的z为0.17左右
+![在这里插入图片描述](https://img-blog.csdnimg.cn/9bd689b6292a4e4dbc540f4056e3f7f1.jpg)
+
+
+## 2021.9.6 - 2021.9.12
+
+**Q：**   请问大家试过怎样解除 px4 的自稳限制吗？ 不想要自稳
+
+
+**A：** 旋翼manual背后就是自稳模式，不想要自稳 飞行模式不设置自稳就可以了
+
+
+------
+**Q：** 普通的pixhawk飞控可以刷pixracer的固件吗？
+
+
+**A：** 他们刷的都是px4固件
+
+
+
+------
+**Q：**  请问执行上面这指令出现下面这个图对吗![在这里插入图片描述](https://img-blog.csdnimg.cn/967bb5c503ba4756b01c158f3209ddd1.jpg)
+
+
+
+**A：** imu detected 或者echo /mavros/imu/data
+
+
+
+------
+**Q：** 有大佬搞过基于3D激光雷达的建图和定位吗， 有没有遇到过融合出来的位姿短时间内还可以，时间稍微久点久会有漂移，会一直累计
+ 
+**A：** 这应该算正常现象吧
+**A：**  这又不是视觉有loop back,我们之前用16线雷达测试的时候也会有点飘
+ **Q：** 那你们后来是怎么解决这个问题的
+ **A：** 可以用外部方法进行修正,长廊环境下飘得比较严重
+  **A：**  外部传感器，比如用gnss吗？
+  我们当时是加了一个单目usb摄像头，跑到一个地方之后用pnp解算到特征物距离，传到ros中修正位置,点云的特征太稀疏了，用特征匹配的方法回环貌似不太行
+ **Q：**  我刚才想的是使用gnss和激光位姿做紧耦合，会相对来说改善一些,我们主要考虑山谷飞行，所以gnss信号也不太好
+
+
+------
+**Q：** 请问大家 px4控制小车的offboard设置和飞机有什么差异吗？我在小车上的设置，无法切换到offboard
+**A：** 可以切啊，不过得持续发控制命令,frame写错了吧,你设置成1看看
+
+------
+**Q：** 请问什么软件可以编辑STL文件
+
+
+**A：** solidworks
+
+
+
+------
+**Q：** 大家好 请问px4做小车的话，电调是只能正转吗
+
+
+**A：** PWM输出范围是1000-2000，在这个范围 有电机可以正转 反转，具体看你用的电机 可能只能正转,电机都不转？ 那你要看下飞控现在pwm输出多少-电调可用吗-电机可用吗，很有可能还没解锁 还没有pwm输出
+**Q：**  我是觉得因为有 数传的通讯,我用遥控是可以的，但是接了offboard 就不行了,运行的戚博的terminal_rover,仿真是可以的
+**A：**  你竟然把我自己没跑成的跑成了？我仿真里就乱转了
+**A：**   仿真里车没有问题，真机测试 怎么也跑不起来
+**Q：** 建议不用px4做小车 不然只能各种踩坑
+
+------
+**Q：** 请问一个关于px4小车的开发问题，pixhawk4有8个I/O口，飞行电机占了4个，我想利用剩下的4个I/O口输出pwm信号，想着直接将遥控器上的三段开关映射到I/O口，是否可行，如果可行怎么才能做到？
+
+
+**A：** 代码不支持，可以通过修改pwm输出的代码可以实现。 
+
+**Q：**  是指mixer里面的代码吗，我看控制组里面只有AUX OUT，没有MAIN OUT，而且要和遥控器映射好像得用到地面站，地面站映射选项只有两个AUX OUT
+
+**A：** 可以改混空   不是 是添加控制量 或者fmu.cpp最外层改 控制量actuator填值
+
+
+------
+**Q：** 请教一下大家，px4v1.11代码中，位置估算模块是怎么样实现调用run函数的啊，求解答
+![在这里插入图片描述](https://img-blog.csdnimg.cn/e2936215328f4b0c80792eaf5f61f3fb.jpg)
+**A：** work queue里调用的吧
+
+--- 
+
+**Q：** 请教一下大家，我在真机飞行的时候用代码进去offboard模式，之后用遥控器切换到altitude模式或者position模式，此时无人机只会自动降落，不会受遥控器的控制，有什么方法可以让遥控器有控制权呢
+**A：** 不进offboard可以
+**A：** https://docs.px4.io/master/en/getting_started/px4_basic_concepts.html#safety-settings-failsafe
+ 你看下是不是failsafe offboard丢失之后设置自动降落了
+ **Q：** 同学你好，我刚刚测试了一下，和failsafe offboard无关。因为我在切换模式的时候qgc没有任何的警告，而我用代码专门将offboard控制信息的频率提高到大于2hz或者关闭offboard的节点，他都会报failsafe enabled:no offboard，也就是说如果和failsafe有关，那qgc会有这个提示。所以得到上面的结论
+ **A：**   直接用mavros 切换模式
+ **Q：**   我想这样做的目的是为了飞机万一失控可以用遥控器进行控制，就是一个安全的考虑
+  **A：**   安全的话卸桨测试,之后加个kill switch就得了
+  **A：**   我这边是遥控器切offboard，遥控器切出，没有这个问题
+   
+
+---
+   
+
+ **Q：**   兄弟们，请问下px4日志查看姿态的roll实时量看哪个参数啊 .setpoint表示的含义是不是设定值啊，就是控制输入的，不是最后实际的姿态量啊
+ ![在这里插入图片描述](https://img-blog.csdnimg.cn/d0121be3b7ad42d38d73c8df35a7b1a5.jpg)
+ **A：**    更确切地说应该叫参考指令或者参考信号
+
+
+---
+
+
+
