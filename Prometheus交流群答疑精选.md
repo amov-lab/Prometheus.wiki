@@ -1082,12 +1082,16 @@ Q: 好 我去试试
 **A：**   先切回去分支 试试单个的
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/3459990fa3304d79bdceba438e3e4e8e.png)
 单个没问题，可以控制 那看这个
-![在这里插入图片描述](https://img-blog.csdnimg.cn/c3588c20ca2a420da5657decdcd91976.png)**Q：**  
+![在这里插入图片描述](https://img-blog.csdnimg.cn/c3588c20ca2a420da5657decdcd91976.png)
+
+**Q：**  
+
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/33cc2043d88c446691e0f9e8a6409ec7.png)
 
 **A：**  unconnected 本质是端口号，但你这里感觉是你分支没切过去 ,群里有运行这个没问题的吗 
 
 **Q：**   显示切了没切成功感觉，我用swarm跑单个的也可以跑,那就不对。。。。吧 
+
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/06c67944c88c4647aca946cee467dba3.png)
 
 **A：**  切过去你编译PX4了吗
@@ -1113,6 +1117,7 @@ make amovlab_sitl_default gazebo
 
 **A：** 感觉不如直接把翻墙设置在路由器里
 这样所有的终端都能上了，一劳永逸
+
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/579170086c4045579566184f5f990346.png)
 
 
@@ -1120,6 +1125,7 @@ make amovlab_sitl_default gazebo
 ------
 **Q：**   报错了，。。。
 请问下各位大佬，为什么提示这个问题
+
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/86decd61740a4d1f827a0960df5a89d3.png)
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/62da972c4b0b4167b5c0c0eff93220b2.png)
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/7486198b49d448e2aced6f5d652e3183.png)
