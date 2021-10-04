@@ -1097,6 +1097,7 @@ Q: 好 我去试试
 **A：**  切过去你编译PX4了吗
 
 **A：**   可能你需要先切分支再递归  我之前递归完以后  分支也切不过来 
+
 **A：**   戚博累了，
 make amovlab_sitl_default gazebo
 
@@ -1132,8 +1133,10 @@ make amovlab_sitl_default gazebo
 
 
 **Q：**  可以了，飞控串口连接的问题
-**A：**   这个是已开始没有发现设备，后来发现了吧？没影响\
-**A ：**  这个是已开始没有发现设备，后来发现了吧？没影响
+
+**A：**   这个是已开始没有发现设备，后来发现了吧？没影响
+
+
 **Q：**   飞控跟nx的串口连接没接好  接好了就显示了
 
 ## 2021.9.27 - 2021.10.4
@@ -1156,8 +1159,11 @@ make amovlab_sitl_default gazebo
 
 
 **A：** arm处理器都可以安装这个包
+
 **A：**   linux
+
 **Q：**  虚拟机x86可以用吗
+
 **A：** 可以网络 端口对就行
 
 
@@ -1166,6 +1172,7 @@ make amovlab_sitl_default gazebo
 
 
 **A：** 把地面设置好一点点 可能是几个纹理重合了 高一点点
+
 **Q：**  地面描述文件中没有高度这项啊，我尝试加过，没变化
 
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/59a444d434414396b2c744d0f7482d15.png)
@@ -1175,8 +1182,11 @@ make amovlab_sitl_default gazebo
 **Q：**  我把原始ground plane删掉就好了，怎么垫高还是不知道
 
 **Q：**   所以还是重叠了啊
+
 **A：**  是的
+
 **Q：**  需要增加sdf的标签，你这个写法直接忽略了 prometheus里好几个world都自定义了地面 可以参考
+
 **A：**  ok
 
 
@@ -1191,10 +1201,13 @@ make amovlab_sitl_default gazebo
 
 
 **A：** 飞控的数据都是组合导航滤波后的吧
+
 **Q：**  嗯嗯 飞控反馈的速度还是比较准确的吧 
  
 **A：**那你应该发邮件问dji的人呀  我说的也只是我的理解，可能有误
+
 **Q：** 用Onboard SDK做A3飞控的上层开发的 哦哦 我在做做实验看一下
+
 **A：** 多尝试就知道了
 
 ------
@@ -1207,6 +1220,7 @@ make amovlab_sitl_default gazebo
 
 
 **A：** 没有 vrpn client ros 没有设置环境变量吗？ 这个包也是要自己装的吧？
+
 **Q：** 有这个路径 嗯嗯，我试试，多谢
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/e96425a5f68f4ed586d383f956bd61e9.png)
 
