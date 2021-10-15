@@ -189,7 +189,9 @@ http://gazebosim.org/tutorials?tut=ros_urdf&cat=connect_ros
 
 
 **A：** 跑的什么节点？
+
 **Q：** px4.sitl,进gazebo后没话题出来,z8300就是一个凌动，赛扬都比他强
+
 **A：**  我没用gazebo 用的px4的飞控,控制模块是可以移植的
 
 ## 2021.6.14 - 2021.6.20
@@ -1288,13 +1290,20 @@ make amovlab_sitl_default gazebo
 
 **A：**   力矩
 
+**Q：**  所以这里三个角度的控制量就是指给的力矩是吧
+
+
+![在这里插入图片描述](https://img-blog.csdnimg.cn/0441e819f68b450ba4fc96ec67ec8f22.jpg#pic_center)
+  
+
+**A：**  对呀，但这里是一个归一化的量 不代表实际值
+
 ------
 
 **Q：** uu们请问有做过无人机组网的嘛  如何把飞控都连到一个WiFi下呀
 
 
-**A：**  路由器—机载电脑 — 飞控 通过nomachine远程控制吗
-
+**A：**  路由器—机载电脑 — 飞控 通过nomachine远程控制
 
 
 
@@ -1305,17 +1314,6 @@ make amovlab_sitl_default gazebo
 
 **A：**  这是一个很正常的遥控器和接收机信号不通， 接收机需要重新校准，试试。  看看遥控器和接收机有没有对频 
 
-------
-
-**Q：**  所以这里三个角度的控制量就是指给的力矩是吧
-
-
-![在这里插入图片描述](https://img-blog.csdnimg.cn/0441e819f68b450ba4fc96ec67ec8f22.jpg#pic_center)
-  
-
-
-
-**A：**  对呀，但这里是一个归一化的量 不代表实际值
 
 
 ------
