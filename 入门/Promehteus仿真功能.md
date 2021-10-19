@@ -134,8 +134,6 @@ roslaunch prometheus_gazebo sitl_astar_hokuyo.launch
 sudo apt install xmlstarlet
 ```
 
-- 切换prometheus_px4飞控固件分支至Prometheus_swarm
-
 ```
 ## 多无人机编队飞行(可实现切换阵型,编队飞行等)，上手难度：★★
 roslaunch prometheus_gazebo sitl_swarm_4uav.launch
@@ -152,7 +150,6 @@ roslaunch prometheus_gazebo sitl_swarm_4uav_4ugv.launch
 ```
 
 ##### launch_ego_planner文件夹（测试阶段！）
- - 注意需要切换prometheus_px4飞控固件分支至Prometheus_swarm
 
 ```
 cd Prometheus
