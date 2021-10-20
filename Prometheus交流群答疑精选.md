@@ -1356,6 +1356,126 @@ make amovlab_sitl_default gazebo
 
 **A：**  那其他的暂时不负责答疑哦
 
+## 2021.10.11 - 2021.10.17
+
+
+------
+**Q：**  Gazebo仿真运行测试，出现上图错误，请问有人知道这是什么导致的呢？
+
+
+![在这里插入图片描述](https://img-blog.csdnimg.cn/23cb062e23a34bdc87f9c9f884d6a6a0.jpg#pic_center)
+
+
+![在这里插入图片描述](https://img-blog.csdnimg.cn/d0da5b4047fb4c65acfe2d281a385c55.jpg#pic_center)
+
+
+ 
+
+
+**A：**  mavros没连接上飞控 ?
+
+**Q：**  跑的那个launch啊
+
+![在这里插入图片描述](https://img-blog.csdnimg.cn/c101da7406a34107a57d349872583c45.jpg)
+
+
+
+**A：**  这个报错好像没关系，你跑别的
+
+------
+
+**Q：**    我安装了orbslam2然后按照那块视频那里把ros-rgbd-publish.cc文件放进去还修改了cmakelists，还是报错，有人帮我看看吗
+
+
+**A：**  source一下，或者调整一下bashrc里面的顺序也许可以
+
+------
+
+**Q：**  今天重新make   amovlab_default gazebo的时候出现了 ninja build stopped :sub command failed 请问大佬们有知道怎么解决的吗
+
+
+**A：**  检查一下你的gazebo版本看看
+
+------
+
+
+**Q：**    阿木实验室的大哥们 在室外做实验，你们是使用什么模块让电脑和无人机的机载电脑处于同一网络下 然后远程登录机载电脑的界面发指令的呢,我用的是手机热点 但是感觉不太稳定啊
+
+
+**A：** 用路由器    好点的路由器  
+
+**A：**  阿木有个homer比较稳定
+
+**A：** 你看看测试效果吧   https://mp.weixin.qq.com/s/_cjtz3jqjNBXypV_Uh890A
+
+**A：**  我是抱着笔记本电脑跟着跑   ,笔记本开热点，三五米吧
+
+------
+
+
+**Q：** 有谁知道这个启动摄像头是什么指令吗?
+我看一下那个摄像头图像，教程上说要先启动摄像头，求大佬指点一下。
+
+
+![在这里插入图片描述](https://img-blog.csdnimg.cn/2f1f2c50fa1f4fd294851516edfa8508.jpg)
+
+
+
+
+**A：**  启动这个launch文件 
+
+![在这里插入图片描述](https://img-blog.csdnimg.cn/ce7337924ba545eda6baeda5e784bc5a.jpg)
+
+------
+
+**Q：** 请教下，有没有人了解或者做过在海面上脱离gps的无人机定位方案
+
+
+
+**A：**  对这块同样感兴趣，在沙漠上、荒野上，视觉也难以定位，应该如何给无人机定位呢
+
+**Q：** 是的，看看有没有大佬做过相关类似的，指条明路
+
+**A：** 无GPS、 毫无特征点、请问针对一堵无边无际的大白墙如何定位呢？ 我也没做过，感觉是个工程问题，要通过多种手段+各类trick协同解决
+
+**A：** imu？潜艇是不是只靠imu定位呢  海里 漆黑，又没有gps 
+
+**A：**  现在唯一想到的就是用足够好精度足够高的imu，撑过5min就可以
+
+**A：**  拍脑袋想的，射几个信标打到墙上  
+
+**A：**  还有声纳？ 应该有
+
+**A：**    应该还有地磁,应该还有高层地图。
+
+
+------
+
+**Q：** 各位大佬，GF  RP丢失是什么原因哦？
+
+![在这里插入图片描述](https://img-blog.csdnimg.cn/69ad6e802cc54ccc933e99d9bded88c7.jpg)
+
+
+
+**A：**  这也没报错显示啊
+
+
+**A：**  估计是mission看成miss了
+
+**Q：**  没报错  飞不起来 螺旋桨不转
+
+
+![在这里插入图片描述](https://img-blog.csdnimg.cn/83d3047acff24b3a861ffc7ec4139248.jpg)
+
+ **A：**    就说mission
+
+ **Q：**  怎么搞？
+
+ **A：**     看wiki
+
+
+
+
 
 
 
