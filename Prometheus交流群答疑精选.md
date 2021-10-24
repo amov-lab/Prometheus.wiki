@@ -1473,6 +1473,44 @@ make amovlab_sitl_default gazebo
 
  **A：**     看wiki
 
+## 2021.10.18 - 2021.10.24
+
+
+------
+
+**Q：** 使用nomachine远程登录刚开机时无法显示桌面 只有把记载电脑接上显示器后才能显示桌面的问题有解决方法吗
+![在这里插入图片描述](https://img-blog.csdnimg.cn/d07d2d1b23a343c68d1bca8da45a2b19.jpg)
+
+
+**A：**    买个显卡欺骗器插上
+
+
+
+
+------
+**Q：** nomachine可以连上，地面站连接不上是什么问题？
+
+
+**A：**  是不是挂着梯子
+
+
+
+------
+**Q：** 网上看到的，随手转的。不过一般resdep不成功也有很多其他解决方法
+[https://mp.weixin.qq.com/s/VGs8oWdhHH6XsHcx21lN4Q](https://mp.weixin.qq.com/s/VGs8oWdhHH6XsHcx21lN4Q)
+
+**A：**  这玩意我以为大家都是挂梯子就好了。。
+
+
+
+**A：**  挂梯子也可能上不去的
+
+
+**A：**  只要梯子的节点多。。。没有上不去的。。。
+
+**A：**  github上有一个在本地更新rosdep的项目
+
+**A：**  最近github限速好像松动了，有时候git项目网速很正常
 
 
 
