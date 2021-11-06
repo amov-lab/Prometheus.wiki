@@ -10,7 +10,7 @@ https://www.bilibili.com/video/BV1v3411k76f?share_source=copy_web
 
 后面将分别介绍2种运行模式，1：独立运行，2：依托Prometheus运行（稍后发布）
 
-### 1 单独运行
+### 1 独立运行
 
 #### 1.1 下载代码、安装依赖
 
@@ -24,7 +24,7 @@ sudo python3 setup.py build develop
 cd ..
 ```
 
-#### 1.2 下载与训练模型
+#### 1.2 下载预训练模型
 
 ```shell
 bash prepare_models.sh
