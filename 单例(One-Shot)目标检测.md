@@ -8,13 +8,14 @@
 
 https://www.bilibili.com/video/BV1v3411k76f?share_source=copy_web
 
-后面将分别介绍2种运行模式，1：独立运行，2：依托Prometheus运行
+后面将分别介绍2种运行模式，1：独立运行，2：依托Prometheus运行（稍后发布）
 
 ### 1 单独运行
 
 #### 1.1 下载代码、安装依赖
 
 ```shell
+# 注意：首先确认是否安装好了cuda和pytorch
 git clone https://gitee.com/jario-jin/One-Shot-Object-Detection.git
 cd One-Shot-Object-Detection
 pip3 install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple/
