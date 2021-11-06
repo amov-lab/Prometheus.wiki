@@ -48,7 +48,7 @@
   - [Yolov5-TensorTR多目标跟踪（Nvidia-TX2/NX平台）](https://github.com/amov-lab/Prometheus/wiki/Prometheus目标检测Yolov5-TensorTR多目标跟踪)
   - [ROS图像RTMP协议推流到地面站，CPU编解码](https://github.com/amov-lab/Prometheus/wiki/将检测结果(ROS图像)推流到地面站)
   - [ROS图像RTSP协议推流到地面站，Nvidia TX2与NX平台，低延时](https://github.com/amov-lab/Prometheus/wiki/ROS图像RTSP协议推流到地面站)
-  - [单例(One-Shot)目标检测](https://github.com/amov-lab/Prometheus/wiki/单例(One Shot)目标检测)
+  - [单例(One-Shot)目标检测](https://github.com/amov-lab/Prometheus/wiki/单例(One-Shot)目标检测)
 
 - Demo学习 - SLAM模块
   
