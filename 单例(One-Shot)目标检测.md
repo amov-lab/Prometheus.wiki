@@ -55,6 +55,7 @@ bash Scripts/install_detection_one_shot.sh
 cd Modules/object_detection_oneshot/
 python3 test_custom_ros.py
 # 稍等2秒，Ctrl+Alt+T打开一个新的命令行界面
+source <path-to-Prometheus>/devel/setup.bash
 roslaunch prometheus_detection oneshot_det.launch
 # 检测结果参考话题 prometheus_msgs.msg 中的 DetectionInfo, MultiDetectionInfo
 ```
