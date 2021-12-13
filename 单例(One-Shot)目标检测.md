@@ -46,7 +46,7 @@ python3 test_custom.py
 
 在命令行中执行如下代码：
 
-```
+```shell
 cd <path to Prometheus>
 bash compile_detection.sh
 # 需保证编译不报错
@@ -57,4 +57,4 @@ python3 test_custom.py
 # 稍等2秒，Ctrl+Alt+T打开一个新的命令行界面
 roslaunch prometheus_detection oneshot_det.launch
 # 检测结果参考话题 prometheus_msgs.msg 中的 DetectionInfo, MultiDetectionInfo
-```shell
+```
