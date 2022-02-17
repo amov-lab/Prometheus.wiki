@@ -80,6 +80,8 @@ roslaunch prometheus_gazebo sitl_aruco_detection.launch
 ## 与其他仿真不同，云台相关仿真使用typhoon_h480模型
 ## 云台基本控制测试
 roslaunch prometheus_gazebo sitl_gimbal_control.launch
+## 云台速度控制测试（如果无法运行请到 https://mp.weixin.qq.com/s/S_kiOZV9NfJWZluiJlAsxg 进行升级)
+roslaunch prometheus_gazebo sitl_gimbal_control_vel.launch
 ## 云台示例程序1：刷锅
 roslaunch prometheus_gazebo sitl_gimbal_circle.launch
 ## 云台示例程序2：目标追踪（无视觉信息反馈，使用目标真值进行控制）
