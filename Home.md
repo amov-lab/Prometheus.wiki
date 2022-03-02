@@ -39,8 +39,8 @@
 
   - [框选识别KCF](https://github.com/amov-lab/Prometheus/wiki/框选识别KCF&SiamRPN)
   - [二维码检测](https://github.com/amov-lab/Prometheus/wiki/二维码检测)
-  - [Yolov5-OpenVINO目标检测（Intel-NUC平台）](https://github.com/amov-lab/Prometheus/wiki/Yolov5-OpenVINO目标检测（Intel-NUC平台）) 
-  - [Yolov5-TensorTR目标检测与点击跟踪（Nvidia-TX2/NX平台）](https://github.com/amov-lab/Prometheus/wiki/Prometheus目标检测Yolov5-TensorTR与点击跟踪)
+  - [YOLOv5-OpenVINO目标检测（Intel-NUC平台）](https://github.com/amov-lab/Prometheus/wiki/Yolov5-OpenVINO目标检测（Intel-NUC平台）) 
+  - [YOLOv5-TensorTR目标检测与点击跟踪（Nvidia-TX2/NX平台）](https://github.com/amov-lab/Prometheus/wiki/Prometheus目标检测Yolov5-TensorTR与点击跟踪)
 
 - Demo学习 - SLAM模块
   
