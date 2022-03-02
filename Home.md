@@ -36,20 +36,11 @@
   - [使用FastPlanner进行轨迹优化](https://github.com/amov-lab/Prometheus/wiki/使用FastPlanner进行轨迹优化)
 - Demo学习 - 目标检测模块
   
-  - [数字识别](https://github.com/amov-lab/Prometheus/wiki/数字识别)
-  - [框选识别KCF](https://github.com/amov-lab/Prometheus/wiki/框选识别KCF)
+
+  - [框选识别KCF](https://github.com/amov-lab/Prometheus/wiki/框选识别KCF&SiamRPN)
   - [二维码检测](https://github.com/amov-lab/Prometheus/wiki/二维码检测)
-  - [自主降落](https://github.com/amov-lab/Prometheus/wiki/自主降落)
-  - [圆形穿越](https://github.com/amov-lab/Prometheus/wiki/圆形穿越)
-  - [颜色识别及巡线](https://github.com/amov-lab/Prometheus/wiki/颜色识别及巡线)
-  - [Yolov3/v4通用目标检测](https://github.com/amov-lab/Prometheus/wiki/YOLO通用目标检测)
   - [Yolov5-OpenVINO目标检测（Intel-NUC平台）](https://github.com/amov-lab/Prometheus/wiki/Yolov5-OpenVINO目标检测（Intel-NUC平台）) 
   - [Yolov5-TensorTR目标检测与点击跟踪（Nvidia-TX2/NX平台）](https://github.com/amov-lab/Prometheus/wiki/Prometheus目标检测Yolov5-TensorTR与点击跟踪)
-  - [Yolov5-TensorTR多目标跟踪（Nvidia-TX2/NX平台）](https://github.com/amov-lab/Prometheus/wiki/Prometheus目标检测Yolov5-TensorTR多目标跟踪)
-  - [ROS图像RTMP协议推流到地面站，CPU编解码](https://github.com/amov-lab/Prometheus/wiki/将检测结果(ROS图像)推流到地面站)
-  - [ROS图像RTSP协议推流到地面站，Nvidia TX2与NX平台，低延时](https://github.com/amov-lab/Prometheus/wiki/ROS图像RTSP协议推流到地面站)
-  - [单例(One-Shot)目标检测](https://github.com/amov-lab/Prometheus/wiki/单例(One-Shot)目标检测)
-  - [带方向目标分割](https://github.com/amov-lab/Prometheus/wiki/Prometheus带方向目标分割)
 
 - Demo学习 - SLAM模块
   
