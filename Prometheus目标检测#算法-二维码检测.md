@@ -2,7 +2,7 @@
 
 Prometheus二维码检测使用教程如下图所示：
 
-<img src="http://jario.ren/images/2204/tutorial_aruco.jpg" alt="tutorial_aruco" style="zoom: 25%;" />
+<img src="http://jario.ren/images/2204/tutorial_aruco.jpg" alt="tutorial_aruco" />
 
 具体请参考相应链接：
 
