@@ -2,7 +2,7 @@
 
 Prometheus通用目标检测使用教程如下图所示：
 
-<img src="http://jario.ren/images/2204/tutorial_tracking.jpg" alt="tutorial_tracking" style="zoom:25%;" />
+<img src="http://jario.ren/images/2204/tutorial_objdet.jpg" alt="tutorial_tracking" />
 
 具体请参考相应链接：
 
