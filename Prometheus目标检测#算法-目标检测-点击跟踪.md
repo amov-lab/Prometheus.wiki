@@ -2,7 +2,7 @@
 
 Prometheus**目标检测+点击跟踪**使用教程如下图所示：
 
-<img src="http://jario.ren/images/2204/tutorial_det_trk.jpg" alt="tutorial_tracking" style="zoom:25%;" />
+<img src="http://jario.ren/images/2204/tutorial_det_trk_1.jpg" alt="tutorial_tracking" />
 
 具体请参考相应链接：
 
