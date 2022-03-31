@@ -36,11 +36,11 @@
   - [使用FastPlanner进行轨迹优化](https://github.com/amov-lab/Prometheus/wiki/使用FastPlanner进行轨迹优化)
 - Demo学习 - 目标检测模块
   
-
-  - [框选识别KCF](https://github.com/amov-lab/Prometheus/wiki/框选识别KCF&SiamRPN)
-  - [二维码检测](https://github.com/amov-lab/Prometheus/wiki/二维码检测)
-  - [YOLOv5-OpenVINO目标检测（Intel-NUC平台）](https://github.com/amov-lab/Prometheus/wiki/Yolov5-OpenVINO目标检测（Intel-NUC平台）) 
-  - [YOLOv5-TensorTR目标检测与点击跟踪（Nvidia-TX2/NX平台）](https://github.com/amov-lab/Prometheus/wiki/Prometheus目标检测Yolov5-TensorTR与点击跟踪)
+  - [目标检测开源模块概述](https://github.com/amov-lab/Prometheus/wiki/Prometheus目标检测-开源模块概述)
+  - [二维码检测](https://github.com/amov-lab/Prometheus/wiki/Prometheus目标检测算法-二维码检测)
+  - [通用目标检测（YOLOv5）](https://github.com/amov-lab/Prometheus/wiki/Prometheus目标检测算法-通用目标检测)
+  - [目标框选跟踪（SiamRPN）](https://github.com/amov-lab/Prometheus/wiki/Prometheus目标检测算法-目标框选跟踪)
+  - [目标检测+点击跟踪](https://github.com/amov-lab/Prometheus/wiki/Prometheus目标检测算法-目标检测+点击跟踪)
 
 - Demo学习 - SLAM模块
   
