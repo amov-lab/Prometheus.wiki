@@ -38,77 +38,7 @@ Yolov5的Neck和Yolov4中一样，都采用FPN+PAN的结构。FPN是自顶向下
 
 <img src="http://jario.ren/images/2201/20220125160256992.png" alt="image-20220125160256992" style="zoom:50%;" />
 
-##### Smooth L1损失
 
-假设$x$为预测框和真实框之间的数值差异
-$$
-\text { smooth }_{L_{1}}(x)=\left\{\begin{array}{rr}
-0.5 x^{2} & \text { if }|x|<1 \\
-|x|-0.5 & \text { otherswise }
-\end{array}\right.
-$$
-其可视化曲线如下图所示
-
-<img src="http://jario.ren/images/2201/image-20220125160924829.png" alt="image-20220125160924829" style="zoom: 80%;" />
-
-主要缺点如下：
-
-- 这种做法的假设是外包框4个点是相互独立的，实际它们是有一定相关性的。
-- 实际评价检测框的指标是**IoU**，这两者是不等价的。
-
-##### IoU损失
-
-对于预测框$B$和真实框$G$，二者的IoU如下：
-$$
-I o U=\frac{|G \cap B|}{|G \cup B|}
-$$
-则IoU损失为1-IoU，显然IoU Loss具有非负性、尺度不变性、同一性、对称性、三角不等性等特点。**但同时**，IoU损失也存在一个很致命的缺点，当B与G的IoU为0时，Loss也为0，网络无法进行训练。
-
-##### GIoU损失
-
-GIoU损失的目的就是解决IoU损失中当B与G不相交时，损失为0的问题。定义如下：
-$$
-G I o U=I o U-\frac{A^{c}-\mathcal{U}}{A^{c}}
-$$
-其中，$A^{c}$为$B$和$G$的最小外接矩形面积，$U=G \cap B$。GIoU损失为1-GIoU，有如下特点：
-
-- 与IoU一样，具有非负性、尺度不变性等特性
-- 任意$B$、$G$都存在，GIoU<=IoU
-- -1< GIoU <=1, 当IoU等于1时，GIoU也等于1
-
-主要缺点有：
-
-- 因为GIoU主要是在收敛$A_c-U$这个值，导致网络优先选择扩大预测框的面积来覆盖真实框，而不是去移动预测框的位置
-- 如下图所示，当$B$覆盖$G$或者被$G$覆盖时，只要$B$与$G$的面积不变，不管$B$与$G$的位置在哪里，IoU损失与GIoU损失都是一个定值
-
-<img src="http://jario.ren/images/2201/image-20220125165707870.png" alt="image-20220125165707870" style="zoom:50%;" />
-
-##### DIoU损失
-
-DIoU损失为了解决上述问题，公式如下：
-$$
-\mathcal{L}_{D I o U}=1-I o U+\frac{\rho^{2}\left(\mathbf{b}, \mathbf{b}^{g t}\right)}{c^{2}}
-$$
-其中，$\rho (\cdot)$为$B$与$G$中心点之间的欧几里得距离，$c$为$B$与$G$最小外接矩的对角线的长度。相比GIoU，DIoU限制的不是最小外接矩与$B$与$G$并集面积的差值，而是直接限制了最小外接矩的面积和$B$与$G$中心点的位置，这会使得网络更倾向于移动预测框的位置来减少损失。同时也加入了IoU元素来使预测框与真实框的覆盖面积更加接近。
-
-同样的DIoU也有着与GIoU相同的一些特性和取值范围。
-
-##### CIoU损失
-
-一个好的回归损失应该考虑三点，分别是覆盖面积、中心点距离和长宽比。
-
-而DIoU只考虑了覆盖面积和中心点距离，所以作者又在DIoU的基础上加入了长宽比的因素提出了CIoU损失，公式如下：
-$$
-\mathcal{L}_{C I o U}=1-I o U+\frac{\rho^{2}\left(\mathbf{b}, \mathbf{b}^{g t}\right)}{c^{2}}+\alpha v
-$$
-其中，$v$就是$B$与$G$长宽比的距离：
-$$
-v=\frac{4}{\pi^{2}}\left(\arctan \frac{w^{g t}}{h^{g t}}-\arctan \frac{w}{h}\right)^{2}
-$$
-$\alpha$是一个权重系数：
-$$
-\alpha=\frac{v}{(1-I o U)+v}
-$$
 
 ## 2.4 数据集
 
