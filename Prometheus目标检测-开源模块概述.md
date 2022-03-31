@@ -6,10 +6,10 @@
 
 ## 目标检测算法
 
-- [二维码检测](https://github.com/amov-lab/Prometheus/wiki/Prometheus目标检测#算法-二维码检测)
-- [通用目标检测（YOLOv5）](https://github.com/amov-lab/Prometheus/wiki/Prometheus目标检测#算法-通用目标检测)
-- [目标框选跟踪（SiamRPN）](https://github.com/amov-lab/Prometheus/wiki/Prometheus目标检测#算法-目标框选跟踪)
-- [目标检测+点击跟踪](https://github.com/amov-lab/Prometheus/wiki/Prometheus目标检测#算法-目标检测+点击跟踪)
+- [二维码检测](https://github.com/amov-lab/Prometheus/wiki/Prometheus目标检测\#算法-二维码检测)
+- [通用目标检测（YOLOv5）](https://github.com/amov-lab/Prometheus/wiki/Prometheus目标检测\#算法-通用目标检测)
+- [目标框选跟踪（SiamRPN）](https://github.com/amov-lab/Prometheus/wiki/Prometheus目标检测\#算法-目标框选跟踪)
+- [目标检测+点击跟踪](https://github.com/amov-lab/Prometheus/wiki/Prometheus目标检测\#算法-目标检测+点击跟踪)
 
 ## 目标检测教程
 
