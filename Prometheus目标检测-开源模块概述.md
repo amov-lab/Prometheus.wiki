@@ -13,7 +13,7 @@
 
 ## 目标检测教程
 
-- [确定图像话题输入](Prometheus目标检测-确定输入.md)
+- [确定图像话题输入](https://github.com/amov-lab/Prometheus/wiki/Prometheus目标检测-确定输入)
 - 相机标定
 - 配置二维码的实际边长和ID号
 - 训练检测模型
