@@ -6,11 +6,11 @@ Prometheus通用目标检测使用教程如下图所示：
 
 具体请参考相应链接：
 
-- 确定图像话题输入
-- 相机标定
-- 训练检测模型
-- 配置目标的实际长宽
-- 输出目标检测结果ROS话题
+- [确定图像话题输入](https://github.com/amov-lab/Prometheus/wiki/Prometheus目标检测-确定输入)
+- [相机标定](https://github.com/amov-lab/Prometheus/wiki/Prometheus目标检测-相机标定)
+- [训练检测模型](https://github.com/amov-lab/Prometheus/wiki/Prometheus目标检测-训练检测模型)
+- [配置目标的实际长宽](https://github.com/amov-lab/Prometheus/wiki/Prometheus目标检测-配置目标的实际长宽)
+- [输出目标检测结果ROS话题](https://github.com/amov-lab/Prometheus/wiki/Prometheus目标检测-输出目标检测结果ROS话题)
 
 # 2 算法原理
 
