@@ -2,7 +2,7 @@
 
 Prometheus目标框选跟踪使用教程如下图所示：
 
-<img src="http://jario.ren/images/2204/tutorial_objdet.jpg" alt="tutorial_objdet" style="zoom:25%;" />
+<img src="http://jario.ren/images/2204/tutorial_tracking_1.jpg" alt="tutorial_objdet" />
 
 具体请参考相应链接：
 
